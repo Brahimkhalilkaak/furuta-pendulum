@@ -1,0 +1,35 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Generated CAD exports (rebuild with: python <part>/<part>.py) ---
+*.step
+*.stp
+*.stl
+*.3mf
+*.brep
+# exception: keep the final assembly so the product can be viewed/downloaded without Python
+!/assembly.step
+
+# --- Generated renders (visual feedback / viewer screenshots) ---
+renders/
+
+# --- Generated 2D drawings: keep the PDFs, ignore PNG previews ---
+**/drawings/*
+!**/drawings/*.pdf
+
+# --- Duplicate reference images (PNG copies are kept) ---
+*.avif
