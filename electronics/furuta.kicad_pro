@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "filename": "furuta.kicad_pro",
+    "version": 3
+  },
+  "sheets": [
+    [
+      "85ce8cd3-0a7d-44f7-b0de-99eec92481fb",
+      "Root"
+    ]
+  ],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "board": {},
+  "net_settings": {},
+  "erc": {}
+}

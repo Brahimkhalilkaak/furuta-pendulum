@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "furuta")(type "KiCad")(uri "${KIPRJMOD}/furuta.kicad_sym")(options "")(descr ""))
+)
